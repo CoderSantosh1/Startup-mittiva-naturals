@@ -1,0 +1,1871 @@
+{
+  "common": {
+    "Metadata": {
+      "title": "Mittiva — Rooted in good soil",
+      "titleTemplate": "%s | Mittiva",
+      "description": "Naturally grown produce, soil care and farm services from Mittiva.",
+      "language": "en"
+    },
+    "Header": {
+      "variants": {
+        "OrganicFarmHeader1": {
+          "logoText": "Mittiva",
+          "logoTagline": "Naturals",
+          "logoUrl": "/",
+          "logoAlt": "Mittiva home",
+          "navigation": [
+            {
+              "label": "Home",
+              "url": "/"
+            },
+            {
+              "label": "About",
+              "url": "/about",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "About Us",
+                  "url": "/about"
+                },
+                {
+                  "label": "Our Process",
+                  "url": "/process"
+                },
+                {
+                  "label": "Sustainability",
+                  "url": "/sustainability"
+                },
+                {
+                  "label": "Our Team",
+                  "url": "/teams"
+                }
+              ]
+            },
+            {
+              "label": "Services",
+              "url": "/services",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "All Services",
+                  "url": "/services"
+                },
+                {
+                  "label": "Organic Farming",
+                  "url": "/services/organic-farming"
+                },
+                {
+                  "label": "Soil Health Care",
+                  "url": "/services/soil-health"
+                },
+                {
+                  "label": "Crop Consultation",
+                  "url": "/services/crop-consultation"
+                },
+                {
+                  "label": "Smart Irrigation",
+                  "url": "/services/smart-irrigation"
+                },
+                {
+                  "label": "Farm-to-Home Delivery",
+                  "url": "/services/farm-to-home"
+                }
+              ]
+            },
+            {
+              "label": "Products",
+              "url": "/products",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "All Products",
+                  "url": "/products"
+                },
+                {
+                  "label": "Seasonal Vegetables",
+                  "url": "/products/seasonal-vegetables"
+                },
+                {
+                  "label": "Orchard Fruits",
+                  "url": "/products/orchard-fruits"
+                },
+                {
+                  "label": "Grains & Pulses",
+                  "url": "/products/grains-and-pulses"
+                },
+                {
+                  "label": "Cold-Pressed Oils",
+                  "url": "/products/cold-pressed-oils"
+                },
+                {
+                  "label": "Forest Honey",
+                  "url": "/products/forest-honey"
+                },
+                {
+                  "label": "Harvest Boxes",
+                  "url": "/package"
+                }
+              ]
+            },
+            {
+              "label": "Journal",
+              "url": "/blogs",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "All Articles",
+                  "url": "/blogs"
+                },
+                {
+                  "label": "Why living soil grows better food",
+                  "url": "/blogs/living-soil"
+                },
+                {
+                  "label": "Drip irrigation basics for small farms",
+                  "url": "/blogs/drip-irrigation-basics"
+                },
+                {
+                  "label": "The quiet comeback of millets",
+                  "url": "/blogs/millets-comeback"
+                },
+                {
+                  "label": "Crop rotation made simple",
+                  "url": "/blogs/crop-rotation"
+                }
+              ]
+            },
+            {
+              "label": "Gallery",
+              "url": "/gallery",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "Photo Gallery",
+                  "url": "/gallery"
+                },
+                {
+                  "label": "Testimonials",
+                  "url": "/testimonial"
+                }
+              ]
+            },
+            {
+              "label": "Contact",
+              "url": "/contact",
+              "dropdown": true,
+              "dropdownItems": [
+                {
+                  "label": "Contact Us",
+                  "url": "/contact"
+                },
+                {
+                  "label": "Enquiry",
+                  "url": "/enquiry"
+                },
+                {
+                  "label": "FAQ",
+                  "url": "/faq"
+                },
+                {
+                  "label": "Privacy Policy",
+                  "url": "/privacy-policy"
+                },
+                {
+                  "label": "Terms of Use",
+                  "url": "/terms"
+                }
+              ]
+            }
+          ],
+          "ctaText": "Enquire now →",
+          "ctaUrl": "/enquiry",
+          "contactPhone": "+91 00000 00000",
+          "contactEmail": "info@xyz.com",
+          "topBarText": "Fresh harvest boxes packed every week"
+        }
+      }
+    },
+    "Footer": {
+      "variants": {
+        "OrganicFarmFooter1": {
+          "description": "Good food begins below ground. We grow, advise and deliver with the soil in mind.",
+          "company": [
+            {
+              "label": "About",
+              "url": "/about"
+            },
+            {
+              "label": "Our Process",
+              "url": "/process"
+            },
+            {
+              "label": "Sustainability",
+              "url": "/sustainability"
+            },
+            {
+              "label": "Team",
+              "url": "/teams"
+            },
+            {
+              "label": "Testimonials",
+              "url": "/testimonial"
+            },
+            {
+              "label": "Harvest Boxes",
+              "url": "/package"
+            },
+            {
+              "label": "FAQ",
+              "url": "/faq"
+            }
+          ],
+          "services": [
+            {
+              "label": "Organic Farming",
+              "url": "/services/organic-farming"
+            },
+            {
+              "label": "Soil Health Care",
+              "url": "/services/soil-health"
+            },
+            {
+              "label": "Crop Consultation",
+              "url": "/services/crop-consultation"
+            },
+            {
+              "label": "Smart Irrigation",
+              "url": "/services/smart-irrigation"
+            },
+            {
+              "label": "Farm-to-Home Delivery",
+              "url": "/services/farm-to-home"
+            }
+          ],
+          "contact": {
+            "address": "Plot 12, Green Valley Road, USA",
+            "phone": "+91 00000 00000",
+            "email": "info@xyz.com"
+          },
+          "copyright": "© 2026 Mittiva Naturals. All rights reserved by",
+          "ownerName": "Lestow",
+          "ownerUrl": "https://www.lestow.com",
+          "legalLinks": [
+            {
+              "label": "Privacy",
+              "url": "/privacy-policy"
+            },
+            {
+              "label": "Terms",
+              "url": "/terms"
+            }
+          ],
+          "columnTitles": {
+            "company": "Company",
+            "services": "Services",
+            "contact": "Visit us"
+          }
+        }
+      }
+    },
+    "NotFound": {
+      "code": "404",
+      "title": "Page not found",
+      "description": "This field is empty.",
+      "buttonText": "Back home",
+      "buttonUrl": "/"
+    }
+  },
+  "categories": {
+    "Organicfarm": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "OrganicFarmHeader1",
+            "Footer": "OrganicFarmFooter1",
+            "CtaBanner": "CtaBanner",
+            "Stats": "Stats"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Banner",
+                  "component": "OrganicFarmBanner1"
+                },
+                {
+                  "key": "Categories",
+                  "component": "OrganicFarmCategories1"
+                },
+                {
+                  "key": "Features",
+                  "component": "OrganicFarmFeatures1"
+                },
+                {
+                  "key": "ServicesOverview",
+                  "component": "OrganicFarmServicesOverview1"
+                },
+                {
+                  "key": "WhyChooseUs",
+                  "component": "OrganicFarmWhyChooseUs1"
+                },
+                {
+                  "key": "LatestProducts",
+                  "component": "OrganicFarmLatestProducts1"
+                },
+                {
+                  "key": "SpecialOffers",
+                  "component": "OrganicFarmSpecialOffers1"
+                },
+                {
+                  "key": "Highlight",
+                  "component": "OrganicFarmHighlight1"
+                },
+                {
+                  "key": "Testimonial",
+                  "component": "OrganicFarmTestimonial1"
+                },
+                {
+                  "key": "GalleryCollection",
+                  "component": "OrganicFarmGalleryCollection1"
+                },
+                {
+                  "key": "Blog",
+                  "component": "OrganicFarmBlog1"
+                },
+                {
+                  "key": "CompanyStatistics",
+                  "component": "OrganicFarmHomeCta1"
+                }
+              ]
+            },
+            "about": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmAboutPageBanner1"
+                },
+                {
+                  "key": "AboutStory",
+                  "component": "OrganicFarmAboutStory1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "Stats"
+                },
+                {
+                  "key": "AboutStory",
+                  "component": "OrganicFarmMission1"
+                },
+                {
+                  "key": "TeamMembers",
+                  "component": "TeamGrid"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "process": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmProcessPageBanner1"
+                },
+                {
+                  "key": "WorkProcess",
+                  "component": "WorkProcessSection"
+                },
+                {
+                  "key": "AboutStory",
+                  "component": "OrganicFarmHarvest1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "sustainability": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmSustainabilityPageBanner1"
+                },
+                {
+                  "key": "MissionPillars",
+                  "component": "OrganicFarmMissionPillars1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "Stats"
+                },
+                {
+                  "key": "AboutStory",
+                  "component": "OrganicFarmZeroWaste1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "teams": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmTeamsPageBanner1"
+                },
+                {
+                  "key": "TeamMembers",
+                  "component": "TeamGrid"
+                },
+                {
+                  "key": "TeamCta",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "gallery": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmGalleryPageBanner1"
+                },
+                {
+                  "key": "GalleryCollection",
+                  "component": "OrganicFarmGalleryCollection1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "testimonial": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmTestimonialPageBanner1"
+                },
+                {
+                  "key": "Testimonial",
+                  "component": "OrganicFarmTestimonial1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "faq": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmFaqPageBanner1"
+                },
+                {
+                  "key": "FAQ",
+                  "component": "OrganicFarmFAQ1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "contact": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmContactPageBanner1"
+                },
+                {
+                  "key": "ContactDetails",
+                  "component": "OrganicFarmContactDetails1"
+                },
+                {
+                  "key": "EnquiryFormSection",
+                  "component": "OrganicFarmEnquiryForm1"
+                }
+              ]
+            },
+            "enquiry": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmEnquiryPageBanner1"
+                },
+                {
+                  "key": "EnquiryFormSection",
+                  "component": "OrganicFarmEnquiryForm1"
+                }
+              ]
+            },
+            "package": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmPackagePageBanner1"
+                },
+                {
+                  "key": "PricingPackages",
+                  "component": "PricingPackages"
+                },
+                {
+                  "key": "FAQ",
+                  "component": "OrganicFarmFAQ1"
+                }
+              ]
+            },
+            "privacy-policy": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmPrivacyPageBanner1"
+                },
+                {
+                  "key": "LegalContent",
+                  "component": "OrganicFarmPrivacyContent1"
+                }
+              ]
+            },
+            "terms": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmTermsPageBanner1"
+                },
+                {
+                  "key": "LegalContent",
+                  "component": "OrganicFarmTermsContent1"
+                }
+              ]
+            },
+            "services": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmServicesPageBanner1"
+                },
+                {
+                  "key": "ServiceListing",
+                  "component": "OrganicFarmServiceListing1"
+                },
+                {
+                  "key": "WorkProcess",
+                  "component": "WorkProcessSection"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "service-detail": {
+              "components": [
+                {
+                  "key": "ServiceDetailSettings",
+                  "component": "ServiceDetailContentSection"
+                },
+                {
+                  "key": "WorkProcess",
+                  "component": "WorkProcessSection"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "products": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmProductsPageBanner1"
+                },
+                {
+                  "key": "ProductCatalog",
+                  "component": "OrganicFarmProductCatalog1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "product-detail": {
+              "components": [
+                {
+                  "key": "ProductCatalog",
+                  "component": "OrganicFarmProductCatalog1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "blogs": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "OrganicFarmBlogPageBanner1"
+                },
+                {
+                  "key": "BlogListing",
+                  "component": "OrganicFarmBlogListing1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "blog-detail": {
+              "components": [
+                {
+                  "key": "BlogListing",
+                  "component": "OrganicFarmBlogListing1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "sections": {
+        "CtaBanner": {
+          "variants": {
+            "CtaBanner": {
+              "title": "Let’s grow something good together",
+              "description": "Tell us about your kitchen or your field. We reply with a plan, not a sales pitch.",
+              "ctaText": "Start an enquiry",
+              "ctaUrl": "/enquiry"
+            }
+          }
+        },
+        "Stats": {
+          "variants": {
+            "Stats": {
+              "stats": [
+                {
+                  "value": "120",
+                  "suffix": "+",
+                  "label": "Partner farms"
+                },
+                {
+                  "value": "3500",
+                  "suffix": "+",
+                  "label": "Families served"
+                },
+                {
+                  "value": "850",
+                  "suffix": "",
+                  "label": "Acres under care"
+                },
+                {
+                  "value": "12",
+                  "suffix": "",
+                  "label": "Years in the field"
+                }
+              ]
+            }
+          }
+        },
+        "Banner": {
+          "variants": {
+            "OrganicFarmBanner1": {
+              "slides": [
+                {
+                  "tagline": "Natural Farming",
+                  "titleLines": [
+                    "Pure & Honest",
+                    "Food For A"
+                  ],
+                  "titleHighlight": "Healthier Tomorrow",
+                  "bgImage": "https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=1800&q=75",
+                  "bgImageAlt": "Farmer tending young plants in a field",
+                  "imagePosition": "50% 35%",
+                  "imageWidth": "78%"
+                },
+                {
+                  "tagline": "Sustainable Agriculture",
+                  "titleLines": [
+                    "Naturally Grown",
+                    "Fresh From Our"
+                  ],
+                  "titleHighlight": "Partner Farms",
+                  "bgImage": "https://images.unsplash.com/photo-1530507629858-e4977d30e9e0?auto=format&fit=crop&w=1800&q=75",
+                  "bgImageAlt": "Farmer holding freshly pulled seedlings",
+                  "imagePosition": "50% 22%",
+                  "imageWidth": "66%"
+                }
+              ]
+            }
+          }
+        },
+        "Categories": {
+          "variants": {
+            "OrganicFarmCategories1": {
+              "tagline": "Our Categories",
+              "title": "Shop by harvest"
+            }
+          }
+        },
+        "Features": {
+          "variants": {
+            "OrganicFarmFeatures1": {
+              "tagline": "About Us",
+              "title": "Soil first.",
+              "titleHighlight": "Food follows.",
+              "description": "Small farms using natural inputs can achieve fairer, more resilient economics when cost reductions from on-farm bio-inputs are paired with direct-to-buyer sales and multi-crop planning. In India, where small .",
+              "experienceYears": "12",
+              "experienceText": "Years",
+              "ctaText": "Our story",
+              "ctaUrl": "/about",
+              "images": [
+                {
+                  "image": "https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=900&q=75",
+                  "imageAlt": "Harvest team in the field"
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?auto=format&fit=crop&w=900&q=75",
+                  "imageAlt": "Hands holding a seedling"
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1524486361537-8ad15938e1a3?auto=format&fit=crop&w=900&q=75",
+                  "imageAlt": "Greenhouse rows"
+                }
+              ],
+              "promises": [
+                {
+                  "title": "Natural inputs",
+                  "icon": "leaf"
+                },
+                {
+                  "title": "Fair prices",
+                  "icon": "rupee"
+                },
+                {
+                  "title": "Fresh delivery",
+                  "icon": "truck"
+                }
+              ]
+            }
+          }
+        },
+        "ServicesOverview": {
+          "variants": {
+            "OrganicFarmServicesOverview1": {
+              "tagline": "Our Services",
+              "title": "What we do",
+              "viewAllText": "All services →",
+              "viewAllUrl": "/services",
+              "readMoreText": "View →",
+              "detailBasePath": "/services"
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "OrganicFarmWhyChooseUs1": {
+              "tagline": "Why Choose Us",
+              "title": "Grown with patience",
+              "backgroundImage": "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=1900&q=75",
+              "points": [
+                "Soil tested",
+                "Traceable to farm",
+                "Picked to order"
+              ],
+              "stats": [
+                {
+                  "value": "120",
+                  "suffix": "+",
+                  "label": "Partner farms"
+                },
+                {
+                  "value": "3500",
+                  "suffix": "+",
+                  "label": "Families"
+                },
+                {
+                  "value": "850",
+                  "suffix": "",
+                  "label": "Acres"
+                }
+              ]
+            }
+          }
+        },
+        "LatestProducts": {
+          "variants": {
+            "OrganicFarmLatestProducts1": {
+              "tagline": "Our Products",
+              "title": "In season now",
+              "detailBasePath": "/products"
+            }
+          }
+        },
+        "SpecialOffers": {
+          "variants": {
+            "OrganicFarmSpecialOffers1": {
+              "tagline": "Special Offers",
+              "title": "Boxes and pantry",
+              "buttonText": "Shop →",
+              "offers": [
+                {
+                  "title": "Harvest boxes",
+                  "desc": "from ₹349 / week",
+                  "url": "/package",
+                  "image": "https://images.unsplash.com/photo-1610348725531-843dff563e2c?auto=format&fit=crop&w=1100&q=75"
+                },
+                {
+                  "title": "Farm pantry",
+                  "desc": "grains, oils & honey",
+                  "url": "/products",
+                  "image": "https://images.unsplash.com/photo-1472141521881-95d0e87e2e39?auto=format&fit=crop&w=1100&q=75"
+                }
+              ]
+            }
+          }
+        },
+        "Highlight": {
+          "variants": {
+            "OrganicFarmHighlight1": {
+              "tagline": "Our Process",
+              "title": "Seed to doorstep",
+              "steps": [
+                {
+                  "title": "Sow",
+                  "image": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=500&q=75"
+                },
+                {
+                  "title": "Grow",
+                  "image": "https://images.unsplash.com/photo-1557234195-bd9f290f0e4d?auto=format&fit=crop&w=500&q=75"
+                },
+                {
+                  "title": "Harvest",
+                  "image": "https://images.unsplash.com/photo-1593105544559-ecb03bf76f82?auto=format&fit=crop&w=500&q=75"
+                },
+                {
+                  "title": "Deliver",
+                  "image": "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=500&q=75"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonial": {
+          "variants": {
+            "OrganicFarmTestimonial1": {
+              "testimonials": [
+                {
+                  "id": "ananya-deshpande",
+                  "name": "Ananya Deshpande",
+                  "role": "Home chef",
+                  "content": "The greens arrive crisp and actually taste of something. I plan my week around the box.",
+                  "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=75",
+                  "rating": 5
+                },
+                {
+                  "id": "ramesh-patil",
+                  "name": "Ramesh Patil",
+                  "role": "Partner farmer",
+                  "content": "The soil plan was simple to follow. My field now holds water much longer after rain.",
+                  "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=75",
+                  "rating": 5
+                },
+                {
+                  "id": "meera-nair",
+                  "name": "Meera Nair",
+                  "role": "Cafe owner",
+                  "content": "Knowing the farm behind each crate makes it easy to tell our guests what they are eating.",
+                  "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=160&q=75",
+                  "rating": 5
+                },
+                {
+                  "id": "arjun-mehta",
+                  "name": "Arjun Mehta",
+                  "role": "Subscriber",
+                  "content": "My children ask for the fruit box now. That says more than any label.",
+                  "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=75",
+                  "rating": 5
+                }
+              ],
+              "image": "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&w=1600&q=75",
+              "imageAlt": "Strawberry picking on the farm",
+              "ui": {
+                "sectionTag": "Testimonials",
+                "sectionTitle": "What people say"
+              }
+            }
+          }
+        },
+        "GalleryCollection": {
+          "variants": {
+            "OrganicFarmGalleryCollection1": {
+              "portfolio": [
+                {
+                  "id": "1",
+                  "image": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "2",
+                  "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "3",
+                  "image": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "4",
+                  "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "5",
+                  "image": "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "6",
+                  "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "7",
+                  "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "8",
+                  "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "9",
+                  "image": "https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "10",
+                  "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "11",
+                  "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1600&q=75"
+                },
+                {
+                  "id": "12",
+                  "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1600&q=75"
+                }
+              ],
+              "ui": {
+                "subtitle": "Moments",
+                "title": "Tap a photo to enlarge",
+                "homeSubtitle": "Our Gallery",
+                "homeTitle": "Days on the farm",
+                "viewAllText": "Open gallery",
+                "viewAllUrl": "/gallery",
+                "fullscreenAlt": "Photo viewer",
+                "openLabel": "Open photo",
+                "previousLabel": "Previous photo",
+                "nextLabel": "Next photo",
+                "closeLabel": "Close"
+              }
+            }
+          }
+        },
+        "Blog": {
+          "variants": {
+            "OrganicFarmBlog1": {
+              "subtitle": "Our Blog",
+              "title": "Field notes",
+              "detailBasePath": "/blogs"
+            }
+          }
+        },
+        "CompanyStatistics": {
+          "variants": {
+            "OrganicFarmHomeCta1": {
+              "tagline": "Get In Touch",
+              "title": "Taste the difference",
+              "ctaText": "Start an enquiry",
+              "ctaUrl": "/enquiry",
+              "backgroundImage": "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=1900&q=75"
+            }
+          }
+        },
+        "ServiceListing": {
+          "variants": {
+            "OrganicFarmServiceListing1": {
+              "services": [
+                {
+                  "id": "organic-farming",
+                  "title": "Organic Farming",
+                  "desc": "Chemical-free cultivation planned around your land and seasons.",
+                  "image": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1000&q=75",
+                  "description": "We help growers move away from synthetic inputs without losing sight of the harvest. The plan starts with your soil, water and market.",
+                  "benefits": [
+                    "Field-by-field transition plan",
+                    "Natural pest and weed control",
+                    "Compost and bio-input recipes",
+                    "Record keeping for certification"
+                  ]
+                },
+                {
+                  "id": "soil-health",
+                  "title": "Soil Health Care",
+                  "desc": "Testing, composting and cover crops that bring soil back to life.",
+                  "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=75",
+                  "description": "Living soil holds more water and feeds crops steadily. We test it, read it with you and build it back season by season.",
+                  "benefits": [
+                    "Soil sampling and reports",
+                    "Vermicompost set-up",
+                    "Green manure and mulching",
+                    "Yearly progress review"
+                  ]
+                },
+                {
+                  "id": "crop-consultation",
+                  "title": "Crop Consultation",
+                  "desc": "On-field advice on rotation, intercropping and timing.",
+                  "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1000&q=75",
+                  "description": "Our field team walks your farm and turns what they see into a simple calendar you can follow.",
+                  "benefits": [
+                    "Crop rotation calendar",
+                    "Intercropping design",
+                    "Seed selection guidance",
+                    "Phone support in season"
+                  ]
+                },
+                {
+                  "id": "smart-irrigation",
+                  "title": "Smart Irrigation",
+                  "desc": "Drip and sprinkler layouts that save water and labour.",
+                  "image": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1000&q=75",
+                  "description": "Water where the roots are, when they need it. We design layouts around your source, slope and crops.",
+                  "benefits": [
+                    "Water source assessment",
+                    "Drip layout design",
+                    "Scheduling by crop stage",
+                    "Maintenance training"
+                  ]
+                },
+                {
+                  "id": "farm-to-home",
+                  "title": "Farm-to-Home Delivery",
+                  "desc": "Weekly harvest boxes packed the same morning they are picked.",
+                  "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1000&q=75",
+                  "description": "Seasonal produce from partner farms to your door, with the farm name on every box.",
+                  "benefits": [
+                    "Weekly or fortnightly boxes",
+                    "Pause or skip any week",
+                    "Returnable crates",
+                    "Traceable to the farm"
+                  ]
+                }
+              ],
+              "ui": {
+                "subtitle": "Services",
+                "title": "How we can help",
+                "detailBasePath": "/services",
+                "readMoreText": "Read more"
+              }
+            }
+          }
+        },
+        "ServiceDetailSettings": {
+          "variants": {
+            "ServiceDetailContentSection": {
+              "overviewLabel": "Overview",
+              "titleSuffix": "with Mittiva",
+              "enquireText": "Enquire now",
+              "enquireUrl": "/enquiry"
+            }
+          }
+        },
+        "ProductCatalog": {
+          "variants": {
+            "OrganicFarmProductCatalog1": {
+              "products": [
+                {
+                  "id": "seasonal-vegetables",
+                  "title": "Seasonal Vegetables",
+                  "price": "from ₹349 / box",
+                  "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=75",
+                  "desc": "Leafy greens, roots and gourds, picked to order.",
+                  "notes": [
+                    "Harvested the same day",
+                    "No ripening agents",
+                    "Changes with the season"
+                  ]
+                },
+                {
+                  "id": "orchard-fruits",
+                  "title": "Orchard Fruits",
+                  "price": "from ₹449 / box",
+                  "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=75",
+                  "desc": "Tree-ripened fruit from small orchards.",
+                  "notes": [
+                    "Ripened on the tree",
+                    "No wax coating",
+                    "Grower named on box"
+                  ]
+                },
+                {
+                  "id": "grains-and-pulses",
+                  "title": "Grains & Pulses",
+                  "price": "from ₹189 / kg",
+                  "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=75",
+                  "desc": "Unpolished rice, millets and dals.",
+                  "notes": [
+                    "Stone cleaned",
+                    "Unpolished",
+                    "Packed in small lots"
+                  ]
+                },
+                {
+                  "id": "cold-pressed-oils",
+                  "title": "Cold-Pressed Oils",
+                  "price": "from ₹299 / bottle",
+                  "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1000&q=75",
+                  "desc": "Wood-pressed groundnut, mustard and sesame.",
+                  "notes": [
+                    "Wood pressed",
+                    "Unrefined",
+                    "Glass bottles"
+                  ]
+                },
+                {
+                  "id": "forest-honey",
+                  "title": "Forest Honey",
+                  "price": "from ₹399 / jar",
+                  "image": "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=1000&q=75",
+                  "desc": "Raw honey gathered by local beekeepers.",
+                  "notes": [
+                    "Never heated",
+                    "Single region",
+                    "Naturally crystallises"
+                  ]
+                }
+              ],
+              "ui": {
+                "subtitle": "Pantry and produce",
+                "title": "Grown with care",
+                "relatedSubtitle": "More",
+                "relatedTitle": "You may also like",
+                "detailBasePath": "/products",
+                "readMoreText": "Read more",
+                "descriptionSuffix": "Sourced from partner farms and packed in small lots.",
+                "enquireText": "Order enquiry",
+                "enquireUrl": "/enquiry"
+              }
+            }
+          }
+        },
+        "BlogListing": {
+          "variants": {
+            "OrganicFarmBlogListing1": {
+              "blogs": [
+                {
+                  "id": "living-soil",
+                  "title": "Why living soil grows better food",
+                  "category": "Soil",
+                  "date": "12 Nov 2026",
+                  "image": "https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1100&q=75",
+                  "excerpt": "Microbes, fungi and earthworms do quiet work that no bag of fertiliser can copy.",
+                  "paragraphs": [
+                    "A handful of healthy soil holds a whole community. Fungi carry water and nutrients to roots, bacteria release them, and earthworms keep the ground open.",
+                    "Compost, mulch and cover crops feed this community. Deep, repeated tilling and bare ground set it back.",
+                    "Start small: keep one plot covered all year and compare how it holds water after the first rains."
+                  ]
+                },
+                {
+                  "id": "drip-irrigation-basics",
+                  "title": "Drip irrigation basics for small farms",
+                  "category": "Water",
+                  "date": "28 Oct 2026",
+                  "image": "https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=1100&q=75",
+                  "excerpt": "A simple layout can cut water use sharply and keep weeds down between rows.",
+                  "paragraphs": [
+                    "Drip lines deliver water slowly at the root zone, so less is lost to sun and run-off.",
+                    "Before buying anything, measure your source: how many litres per hour it gives in the driest month.",
+                    "Filter the water, flush the lines monthly and check emitters by hand."
+                  ]
+                },
+                {
+                  "id": "millets-comeback",
+                  "title": "The quiet comeback of millets",
+                  "category": "Food",
+                  "date": "09 Oct 2026",
+                  "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=75",
+                  "excerpt": "Hardy, quick and full of character, millets suit both dry fields and modern kitchens.",
+                  "paragraphs": [
+                    "Millets need less water than paddy and finish their season quickly.",
+                    "In the kitchen, begin with foxtail or little millet in place of rice for one meal a week.",
+                    "Soaking for a few hours gives a softer, fluffier result."
+                  ]
+                },
+                {
+                  "id": "crop-rotation",
+                  "title": "Crop rotation made simple",
+                  "category": "Farming",
+                  "date": "21 Sep 2026",
+                  "image": "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1100&q=75",
+                  "excerpt": "Follow heavy feeders with legumes and let the field do part of the work.",
+                  "paragraphs": [
+                    "Growing the same crop repeatedly invites the same pests and drains the same nutrients.",
+                    "Group crops into leaf, fruit, root and legume, then move each group along every season.",
+                    "Write it down. A one-page field map is enough to stay on track."
+                  ]
+                }
+              ],
+              "ui": {
+                "subtitle": "Latest",
+                "title": "Read and try",
+                "relatedSubtitle": "Journal",
+                "relatedTitle": "Keep reading",
+                "crumbLabel": "Journal",
+                "detailBasePath": "/blogs",
+                "readMoreText": "Read more"
+              }
+            }
+          }
+        },
+        "TeamMembers": {
+          "variants": {
+            "TeamGrid": {
+              "teams": [
+                {
+                  "id": "kavita-rao",
+                  "name": "Kavita Rao",
+                  "role": "Founder & Grower",
+                  "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=75"
+                },
+                {
+                  "id": "sanjay-kulkarni",
+                  "name": "Sanjay Kulkarni",
+                  "role": "Soil Scientist",
+                  "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=500&q=75"
+                },
+                {
+                  "id": "priya-sharma",
+                  "name": "Priya Sharma",
+                  "role": "Farmer Relations",
+                  "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=75"
+                },
+                {
+                  "id": "imran-shaikh",
+                  "name": "Imran Shaikh",
+                  "role": "Harvest & Logistics",
+                  "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=500&q=75"
+                }
+              ],
+              "ui": {
+                "subtitle": "People",
+                "title": "Meet the team",
+                "pageTitle": "Hands behind the harvest"
+              }
+            }
+          }
+        },
+        "AboutStory": {
+          "variants": {
+            "OrganicFarmAboutStory1": {
+              "tagline": "Our story",
+              "title": "From one tired field",
+              "description": "Years of heavy inputs had left the ground hard and pale. Compost, patience and neighbours who shared what they knew brought it back.",
+              "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=75",
+              "points": [
+                "Founded by growers",
+                "Field-tested methods",
+                "Transparent sourcing",
+                "Community learning"
+              ],
+              "ctaText": "See our process",
+              "ctaUrl": "/process"
+            },
+            "OrganicFarmMission1": {
+              "tagline": "Our mission",
+              "title": "Healthy soil, fair income, honest food",
+              "description": "We want farming to leave land richer than it found it, and to pay the people who do it properly.",
+              "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1000&q=75",
+              "points": [
+                "Restore soil",
+                "Save water",
+                "Pay fairly",
+                "Waste less"
+              ]
+            },
+            "OrganicFarmHarvest1": {
+              "tagline": "Harvest day",
+              "title": "Picked in the morning",
+              "description": "Harvest starts early, while leaves are cool. Produce is sorted by hand and packed the same day.",
+              "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1000&q=75",
+              "points": [
+                "Hand sorted",
+                "No ripening agents",
+                "Returnable crates",
+                "Farm-named labels"
+              ]
+            },
+            "OrganicFarmZeroWaste1": {
+              "tagline": "Zero waste",
+              "title": "Nothing good goes to the bin",
+              "description": "Odd-shaped produce goes into value boxes and trimmings go back to compost.",
+              "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=75",
+              "points": [
+                "Value boxes",
+                "On-farm compost",
+                "Crate returns",
+                "Food donations"
+              ]
+            }
+          }
+        },
+        "MissionPillars": {
+          "variants": {
+            "OrganicFarmMissionPillars1": {
+              "subtitle": "Our commitments",
+              "title": "What we work on",
+              "features": [
+                {
+                  "icon": "💧",
+                  "title": "Water",
+                  "desc": "Drip irrigation, mulch and rain harvesting."
+                },
+                {
+                  "icon": "🌍",
+                  "title": "Soil carbon",
+                  "desc": "Cover crops and less tillage."
+                },
+                {
+                  "icon": "♻️",
+                  "title": "Packaging",
+                  "desc": "Returnable crates and paper wraps."
+                },
+                {
+                  "icon": "🦋",
+                  "title": "Biodiversity",
+                  "desc": "Hedgerows and flowering strips."
+                },
+                {
+                  "icon": "☀️",
+                  "title": "Energy",
+                  "desc": "Solar pumps where they make sense."
+                },
+                {
+                  "icon": "👩‍🌾",
+                  "title": "Livelihoods",
+                  "desc": "Training and steady demand."
+                }
+              ]
+            }
+          }
+        },
+        "WorkProcess": {
+          "variants": {
+            "WorkProcessSection": {
+              "steps": [
+                {
+                  "title": "Listen",
+                  "desc": "We visit, taste, test and ask what you need."
+                },
+                {
+                  "title": "Plan",
+                  "desc": "A season-wise plan for soil, seed and water."
+                },
+                {
+                  "title": "Grow",
+                  "desc": "Natural inputs, regular field checks and records."
+                },
+                {
+                  "title": "Deliver",
+                  "desc": "Picked in the morning, packed the same day."
+                }
+              ],
+              "headings": {
+                "process": {
+                  "subtitle": "Step by step",
+                  "title": "Seed to plate"
+                },
+                "services": {
+                  "subtitle": "Process",
+                  "title": "How we work"
+                },
+                "serviceDetail": {
+                  "subtitle": "Process",
+                  "title": "What happens next"
+                }
+              }
+            }
+          }
+        },
+        "PricingPackages": {
+          "variants": {
+            "PricingPackages": {
+              "packages": [
+                {
+                  "name": "Sprout",
+                  "price": 349,
+                  "audience": "For 1–2 people",
+                  "recommended": false,
+                  "features": [
+                    "5 seasonal vegetables",
+                    "1 herb bunch",
+                    "Weekly delivery"
+                  ]
+                },
+                {
+                  "name": "Harvest",
+                  "price": 649,
+                  "audience": "For a family of 4",
+                  "recommended": true,
+                  "features": [
+                    "8 vegetables",
+                    "2 fruits",
+                    "Herbs and greens"
+                  ]
+                },
+                {
+                  "name": "Orchard",
+                  "price": 999,
+                  "audience": "For big kitchens",
+                  "recommended": false,
+                  "features": [
+                    "10 vegetables",
+                    "4 fruits",
+                    "1 pantry item"
+                  ]
+                }
+              ],
+              "ui": {
+                "currency": "₹",
+                "periodSuffix": "/week",
+                "subtitle": "Plans",
+                "title": "Choose your box",
+                "chooseText": "Choose",
+                "chooseUrl": "/enquiry"
+              }
+            }
+          }
+        },
+        "FAQ": {
+          "variants": {
+            "OrganicFarmFAQ1": {
+              "faqs": [
+                {
+                  "question": "Are all products certified organic?",
+                  "answer": "This is demo content. Replace it with your real certification details, certificate numbers and the certifying body before going live."
+                },
+                {
+                  "question": "Which areas do you deliver to?",
+                  "answer": "Add your delivery cities and pin codes here. Delivery days can differ by area."
+                },
+                {
+                  "question": "Can I skip a week?",
+                  "answer": "Yes. Boxes can be paused or skipped before the weekly cut-off."
+                },
+                {
+                  "question": "Do you work with new organic farmers?",
+                  "answer": "Yes. The transition plan is built for growers in their first seasons."
+                },
+                {
+                  "question": "How should I store the produce?",
+                  "answer": "Keep leafy greens wrapped in a damp cloth in the fridge, and roots somewhere cool and dark."
+                }
+              ],
+              "ui": {
+                "subtitle": "Help",
+                "title": "Good to know",
+                "ctaTitle": "Still have a question?"
+              }
+            }
+          }
+        },
+        "TeamCta": {
+          "variants": {
+            "CtaBanner": {
+              "title": "Want to work with us?",
+              "description": "Write to us about roles on farms and in our packing shed."
+            }
+          }
+        },
+        "ContactDetails": {
+          "variants": {
+            "OrganicFarmContactDetails1": {
+              "tagline": "Say hello",
+              "title": "We are close to the fields",
+              "details": [
+                {
+                  "icon": "📍",
+                  "label": "Address",
+                  "value": "Plot 12, Green Valley Road, USA"
+                },
+                {
+                  "icon": "📞",
+                  "label": "Phone",
+                  "value": "+91 00000 00000"
+                },
+                {
+                  "icon": "✉️",
+                  "label": "Email",
+                  "value": "info@xyz.com"
+                },
+                {
+                  "icon": "🕗",
+                  "label": "Hours",
+                  "value": "Mon–Sat, 8 am to 6 pm"
+                }
+              ]
+            }
+          }
+        },
+        "EnquiryFormSection": {
+          "variants": {
+            "OrganicFarmEnquiryForm1": {
+              "successTitle": "Thank you!",
+              "successMessage": "This is a demo form, so nothing was sent. Connect it to your email or CRM before going live.",
+              "resetText": "Send another →",
+              "nameLabel": "Name",
+              "phoneLabel": "Phone",
+              "emailLabel": "Email",
+              "topicLabel": "Interested in",
+              "topicOptions": [
+                {
+                  "value": "organic-farming",
+                  "label": "Organic Farming"
+                },
+                {
+                  "value": "soil-health",
+                  "label": "Soil Health Care"
+                },
+                {
+                  "value": "crop-consultation",
+                  "label": "Crop Consultation"
+                },
+                {
+                  "value": "smart-irrigation",
+                  "label": "Smart Irrigation"
+                },
+                {
+                  "value": "farm-to-home",
+                  "label": "Farm-to-Home Delivery"
+                },
+                {
+                  "value": "seasonal-vegetables",
+                  "label": "Seasonal Vegetables"
+                },
+                {
+                  "value": "orchard-fruits",
+                  "label": "Orchard Fruits"
+                },
+                {
+                  "value": "grains-and-pulses",
+                  "label": "Grains & Pulses"
+                },
+                {
+                  "value": "cold-pressed-oils",
+                  "label": "Cold-Pressed Oils"
+                },
+                {
+                  "value": "forest-honey",
+                  "label": "Forest Honey"
+                }
+              ],
+              "messageLabel": "Message",
+              "submitButtonText": "Send message →"
+            }
+          }
+        },
+        "LegalContent": {
+          "variants": {
+            "OrganicFarmPrivacyContent1": {
+              "terms": [
+                {
+                  "title": "What we collect",
+                  "desc": "Details you type into our forms, such as name, phone and email."
+                },
+                {
+                  "title": "How we use it",
+                  "desc": "To reply to your enquiry and to manage orders."
+                },
+                {
+                  "title": "Sharing",
+                  "desc": "We do not sell personal details."
+                },
+                {
+                  "title": "Your choices",
+                  "desc": "Ask us to update or delete your details at any time."
+                }
+              ]
+            },
+            "OrganicFarmTermsContent1": {
+              "terms": [
+                {
+                  "title": "Using this site",
+                  "desc": "Content is for general information."
+                },
+                {
+                  "title": "Orders",
+                  "desc": "Orders are confirmed only after we reply."
+                },
+                {
+                  "title": "Pricing",
+                  "desc": "Prices may change with season and availability."
+                },
+                {
+                  "title": "Contact",
+                  "desc": "Write to us with any question about these terms."
+                }
+              ]
+            }
+          }
+        },
+        "PageBanner": {
+          "variants": {
+            "OrganicFarmAboutPageBanner1": {
+              "metaTitle": "About",
+              "title": "About Mittiva",
+              "description": "Mitti means soil. It is where everything we do begins.",
+              "backgroundImage": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "About Mittiva"
+                }
+              ]
+            },
+            "OrganicFarmProcessPageBanner1": {
+              "metaTitle": "Our Process",
+              "title": "Our Process",
+              "description": "Slow where it matters, quick where freshness counts.",
+              "backgroundImage": "https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Process"
+                }
+              ]
+            },
+            "OrganicFarmSustainabilityPageBanner1": {
+              "metaTitle": "Sustainability",
+              "title": "Sustainability",
+              "description": "Leaving land, water and people better off.",
+              "backgroundImage": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Sustainability"
+                }
+              ]
+            },
+            "OrganicFarmTeamsPageBanner1": {
+              "metaTitle": "Team",
+              "title": "Our Team",
+              "description": "Growers, scientists and packers working as one.",
+              "backgroundImage": "https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Team"
+                }
+              ]
+            },
+            "OrganicFarmGalleryPageBanner1": {
+              "metaTitle": "Gallery",
+              "title": "Gallery",
+              "description": "Fields, harvests and market mornings.",
+              "backgroundImage": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Gallery"
+                }
+              ]
+            },
+            "OrganicFarmTestimonialPageBanner1": {
+              "metaTitle": "Testimonials",
+              "title": "Testimonials",
+              "description": "Sample reviews. Swap in your real customers before launch.",
+              "backgroundImage": "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Testimonials"
+                }
+              ]
+            },
+            "OrganicFarmFaqPageBanner1": {
+              "metaTitle": "FAQ",
+              "title": "FAQ",
+              "description": "Quick answers to common questions.",
+              "backgroundImage": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "FAQ"
+                }
+              ]
+            },
+            "OrganicFarmContactPageBanner1": {
+              "metaTitle": "Contact",
+              "title": "Contact Us",
+              "description": "Visit, call or write. We like hearing from you.",
+              "backgroundImage": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Contact Us"
+                }
+              ]
+            },
+            "OrganicFarmEnquiryPageBanner1": {
+              "metaTitle": "Enquiry",
+              "title": "Enquiry",
+              "description": "Tell us what you are looking for.",
+              "backgroundImage": "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Enquiry"
+                }
+              ]
+            },
+            "OrganicFarmPackagePageBanner1": {
+              "metaTitle": "Harvest Boxes",
+              "title": "Harvest Boxes",
+              "description": "Demo pricing. Set your own before launch.",
+              "backgroundImage": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Harvest Boxes"
+                }
+              ]
+            },
+            "OrganicFarmPrivacyPageBanner1": {
+              "metaTitle": "Privacy Policy",
+              "title": "Privacy Policy",
+              "description": "Placeholder text. Have it reviewed before going live.",
+              "backgroundImage": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Privacy Policy"
+                }
+              ]
+            },
+            "OrganicFarmTermsPageBanner1": {
+              "metaTitle": "Terms of Use",
+              "title": "Terms of Use",
+              "description": "Placeholder text. Have it reviewed before going live.",
+              "backgroundImage": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Terms of Use"
+                }
+              ]
+            },
+            "OrganicFarmServicesPageBanner1": {
+              "metaTitle": "Services",
+              "title": "Our Services",
+              "description": "Help for growers and households.",
+              "backgroundImage": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Services"
+                }
+              ]
+            },
+            "OrganicFarmProductsPageBanner1": {
+              "metaTitle": "Products",
+              "title": "Our Products",
+              "description": "Demo prices shown. Availability follows the season.",
+              "backgroundImage": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Products"
+                }
+              ]
+            },
+            "OrganicFarmBlogPageBanner1": {
+              "metaTitle": "Journal",
+              "title": "Field Journal",
+              "description": "Practical notes on soil, water and food.",
+              "backgroundImage": "https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1600&q=75",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Field Journal"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
