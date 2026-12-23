@@ -5,6 +5,7 @@ import HeroSlider from "@/components/home/HeroSlider";
 import AboutUs from "@/components/home/AboutUs";
 import Voices from "@/components/home/Voices";
 import Ribbon from "@/components/home/Ribbon";
+import Label from "@/components/home/Label";
 import { Button } from "@/components/ui";
 import { img, posts, products, services } from "@/lib/data";
 
@@ -15,6 +16,10 @@ const h2 = "font-display text-3xl font-semibold leading-tight sm:text-5xl";
 function Circles() {
   return (
     <section className={`${wrap} py-12 sm:py-16`}>
+      <Reveal className="mb-9 text-center">
+        <Label center>Our Categories</Label>
+        <h2 className={h2}>Shop by harvest</h2>
+      </Reveal>
       <div className="grid grid-cols-2 gap-6 min-[500px]:grid-cols-3 md:grid-cols-5">
         {products.map((p, i) => (
           <Reveal key={p.slug} from="zoom" delay={i * 90} className="last:col-span-2 min-[500px]:last:col-span-1">
@@ -36,7 +41,10 @@ function Panels() {
   return (
     <section className={`${wrap} py-16 sm:py-24`}>
       <Reveal className="mb-8 flex flex-wrap items-end justify-between gap-4">
-        <h2 className={h2}>What we do</h2>
+        <div>
+          <Label>Our Services</Label>
+          <h2 className={h2}>What we do</h2>
+        </div>
         <Link href="/services" className="font-bold text-clay underline underline-offset-8">All services →</Link>
       </Reveal>
       <Reveal className="flex flex-col gap-3 lg:h-[500px] lg:flex-row">
@@ -62,7 +70,15 @@ function NumberBanner() {
     <section className="relative bg-cover bg-center py-24 text-center text-white sm:py-36 lg:bg-fixed" style={{ backgroundImage: `url(${img("1495107334309-fcf20504a5ab", 1900)})` }}>
       <div className="absolute inset-0 bg-deep/55" />
       <div className={`${wrap} relative`}>
-        <Reveal from="zoom"><h2 className="font-display text-4xl font-semibold sm:text-6xl">Grown with patience</h2></Reveal>
+        <Reveal from="zoom">
+          <Label center light>Why Choose Us</Label>
+          <h2 className="font-display text-4xl font-semibold sm:text-6xl">Grown with patience</h2>
+        </Reveal>
+        <Reveal delay={150} className="mt-7 flex flex-wrap justify-center gap-3">
+          {["Soil tested", "Traceable to farm", "Picked to order"].map((r) => (
+            <span key={r} className="rounded-full border border-white/40 bg-white/10 px-5 py-2 text-sm font-bold backdrop-blur">✓ {r}</span>
+          ))}
+        </Reveal>
         <div className="mt-10 flex flex-wrap justify-center gap-x-14 gap-y-6">
           {stats.map(([n, s, label], i) => (
             <Reveal key={label} delay={i * 150}>
@@ -81,7 +97,10 @@ function Bento() {
   const size = ["col-span-2 row-span-2", "col-span-2", "col-span-1", "col-span-1", "col-span-2 md:col-span-4"];
   return (
     <section className={`${wrap} py-16 sm:py-24`}>
-      <Reveal className="mb-8 text-center"><h2 className={h2}>In season now</h2></Reveal>
+      <Reveal className="mb-8 text-center">
+        <Label center>Our Products</Label>
+        <h2 className={h2}>In season now</h2>
+      </Reveal>
       <div className="grid auto-rows-[11rem] grid-cols-2 gap-3 sm:auto-rows-[14rem] sm:gap-4 md:grid-cols-4">
         {products.map((p, i) => (
           <Reveal key={p.slug} from="zoom" delay={i * 90} className={size[i]}>
@@ -102,7 +121,12 @@ function Bento() {
 /* 6. slanted twin banners */
 function TwinBanners() {
   return (
-    <section className="grid overflow-x-clip md:grid-cols-2">
+    <section className="overflow-x-clip">
+      <Reveal className={`${wrap} mb-8 text-center`}>
+        <Label center>Special Offers</Label>
+        <h2 className={h2}>Boxes and pantry</h2>
+      </Reveal>
+      <div className="grid md:grid-cols-2">
       {[["Harvest boxes", "from ₹349 / week", "/boxes", "1610348725531-843dff563e2c", "bg-clay", "left"], ["Farm pantry", "grains, oils & honey", "/products", "1472141521881-95d0e87e2e39", "bg-ink", "right"]].map(([title, sub, href, pic, tone, from]) => (
         <Reveal key={title} from={from}>
           <Link href={href} className={`group relative flex min-h-64 items-center overflow-hidden text-white sm:min-h-80 ${tone}`}>
@@ -115,6 +139,7 @@ function TwinBanners() {
           </Link>
         </Reveal>
       ))}
+      </div>
     </section>
   );
 }
@@ -125,7 +150,10 @@ function Journey() {
   return (
     <section className="bg-deep py-16 text-sand sm:py-24">
       <div className={wrap}>
-        <Reveal className="text-center"><h2 className={h2}>Seed to doorstep</h2></Reveal>
+        <Reveal className="text-center">
+          <Label center light>Our Process</Label>
+          <h2 className={h2}>Seed to doorstep</h2>
+        </Reveal>
         <div className="relative mt-12 grid grid-cols-2 gap-x-4 gap-y-10 lg:grid-cols-4">
           <span className="absolute inset-x-0 top-1/2 hidden border-t-2 border-dashed border-marigold/50 lg:block" />
           {steps.map(([name, pic], i) => (
@@ -142,11 +170,26 @@ function Journey() {
 }
 
 /* 9. two-way photo ribbon */
+function Testimonial() {
+  return (
+    <section className="pt-16 sm:pt-24">
+      <Reveal className={`${wrap} mb-8`}>
+        <Label>Testimonials</Label>
+        <h2 className={h2}>What people say</h2>
+      </Reveal>
+      <Voices />
+    </section>
+  );
+}
+
 function FarmDays() {
   return (
     <section className="overflow-hidden py-16 sm:py-24">
       <Reveal className={`${wrap} mb-8 flex flex-wrap items-center justify-between gap-4`}>
-        <h2 className={h2}>Days on the farm</h2>
+        <div>
+          <Label>Our Gallery</Label>
+          <h2 className={h2}>Days on the farm</h2>
+        </div>
         <Button href="/gallery" tone="ink">Open gallery</Button>
       </Reveal>
       <Ribbon />
@@ -170,7 +213,10 @@ function Magazine() {
           </Link>
         </Reveal>
         <div>
-          <Reveal><h2 className={h2}>Field notes</h2></Reveal>
+          <Reveal>
+            <Label>Our Blog</Label>
+            <h2 className={h2}>Field notes</h2>
+          </Reveal>
           <div className="mt-6 divide-y divide-ink/15">
             {rest.map((p, i) => (
               <Reveal key={p.slug} from="right" delay={i * 120}>
@@ -199,6 +245,7 @@ function Closing() {
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-deep/30 to-deep/85" />
       <div className={`${wrap} flex min-h-[26rem] flex-col items-center justify-end pb-14 text-center sm:min-h-[32rem]`}>
         <Reveal>
+          <Label center light>Get In Touch</Label>
           <h2 className="font-display text-4xl font-semibold sm:text-6xl">Taste the difference</h2>
           <div className="mt-7"><Button href="/enquiry">Start an enquiry</Button></div>
         </Reveal>
@@ -218,7 +265,7 @@ export default function Home() {
       <Bento />
       <TwinBanners />
       <Journey />
-      <Voices />
+      <Testimonial />
       <FarmDays />
       <Magazine />
       <Closing />

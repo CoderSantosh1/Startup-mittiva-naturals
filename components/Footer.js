@@ -37,8 +37,18 @@ export default function Footer() {
       </Reveal>
       <div className="border-t border-sand/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-5 pb-24 text-xs text-sand/60 sm:flex-row sm:pb-5 sm:pr-24">
-          <span>© 2026 Mittiva Naturals. All rights reserved.</span>
-          <span className="flex gap-5"><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></span>
+        <span>
+          © 2026 Mittiva Naturals. All rights reserved by{" "}
+          <a
+            href="https://www.lestow.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-red-500 transition-colors"
+          >
+            Lestow
+          </a>
+        </span>          
+        <span className="flex gap-5"><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></span>
         </div>
       </div>
     </footer>
