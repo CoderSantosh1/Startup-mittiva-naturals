@@ -76,7 +76,7 @@ export default function AboutUs() {
             <span className="block overflow-hidden pb-1"><span data-slide style={delay(250)} className="block">Soil first.</span></span>
             <span className="block overflow-hidden pb-1"><em data-slide style={delay(500)} className="block text-clay">Food follows.</em></span>
           </h2>
-          <p data-rise style={delay(750)} className="mt-4 text-ink/70">Small farms, natural inputs, fair prices.</p>
+          <p data-rise style={delay(750)} className="mt-4 text-ink/70">Small farms using natural inputs can achieve fairer, more resilient economics when cost reductions from on-farm bio-inputs are paired with direct-to-buyer sales and multi-crop planning. In India, where small .</p>
           <ul className="mt-7 grid grid-cols-3 gap-3">
             {promises.map(([label, d], i) => (
               <li key={label} data-pop style={delay(950 + i * 220)}>
